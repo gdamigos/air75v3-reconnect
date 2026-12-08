@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist/
+*.user
+.vs/
+
+# Local settings
+.env
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Local research notes (not published)
+research_notes/
+reports/
+
+# Editor settings
+.vscode/
